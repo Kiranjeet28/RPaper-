@@ -1,0 +1,9 @@
+Research Problem (Formal Version for Paper)
+
+In recent years, Linux distributions have become increasingly popular among students in various academic fields such as computer science, cybersecurity, software development, and general academic studies. Numerous distributions such as Ubuntu, Kali Linux, Lubuntu, Linux Lite, and Debian offer different features, desktop environments, system requirements, and performance characteristics.
+
+However, many students using mid-range laptops lack clear, empirical guidance on which Linux distribution best suits their specific academic needs while maintaining optimal system performance. Distribution selection is often based on popularity, recommendations, or online opinions rather than scientific performance evaluation.
+
+Mid-range hardware systems, although capable, still have performance limitations when running resource-intensive tasks such as programming environments, virtualization tools, cybersecurity labs, and multitasking applications. Choosing an unsuitable distribution may lead to reduced performance, inefficient resource utilization, and poor user experience.
+
+Therefore, there is a need for a systematic and empirical performance evaluation of selected Linux distributions on mid-range hardware systems to provide students with data-driven recommendations tailored to their academic fields.
